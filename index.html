@@ -463,7 +463,7 @@ body {
   <div class="wrap hero">
     <div class="hero-grid">
       <div class="hero-image">
-        <div class="placeholder">✨ Product Image</div>
+        <div class="placeholder"> Product Image</div>
       </div>
       <div>
         <span class="badge in-stock">✦ In Stock</span>
@@ -480,11 +480,11 @@ body {
 
   <div class="wrap" style="padding: 40px 20px; border-top: 3px solid #E83F6F;">
     <h2>You may also like</h2>
-    <p style="font-style: italic; color: #1D201F;">Frequently bought together, historically. Not anymore.</p>
+    <p style="font-style: italic; color: #1D201F;">Frequently bought together, Not in-sale anymore.</p>
     <div class="also-grid">
       <div class="also-card">
         <div class="swatch" style="background: linear-gradient(135deg, #E83F6F, #FFBF00);"></div>
-        <div class="name">Bitterness</div>
+        <div class="name"> Crazy Bitch Mode</div>
         <span class="badge gone">Discontinued</span>
       </div>
       <div class="also-card">
@@ -516,15 +516,14 @@ body {
     <div class="product-grid">
       <div>
         <div class="gallery-main">
-          <div class="placeholder">📸 Product Image</div>
+           <img src="photo-1.jpg" alt="Now with new features.">
         </div>
         <div class="gallery-thumbs">
-          <div class="placeholder-thumb">📸</div>
-          <div class="placeholder-thumb">📸</div>
-          <div class="placeholder-thumb">📸</div>
-          <div class="placeholder-thumb">📸</div>
-          <div class="placeholder-thumb">📸</div>
-          <div class="placeholder-thumb">📸</div>
+          <img src="photo-2.jpg" alt="Now with new features.">
+           <img src="photo-3.jpg" alt="Now with new features.">
+           <img src="photo-4.jpg" alt="Now with new features.">
+           <img src="photo-5.jpg" alt="Now with new features.">
+           <img src="photo-6.jpg" alt="Now with new features.">
         </div>
       </div>
 
@@ -546,9 +545,9 @@ body {
           <li><span class="tag">Restored</span> Self-respect, back.</li>
         </ul>
 
-        <button class="btn btn-primary btn-block" onclick="addToCart()">🛒 Add to Cart</button>
+        <button class="btn btn-primary btn-block" onclick="addToCart()"> Add to Cart</button>
         <a class="btn btn-outline btn-block" style="margin-top:10px; cursor:pointer;" onclick="showPage('checkout')">→ Checkout</a>
-        <p style="margin-top:15px; font-size:14px;">📦 Delivery available. Select at checkout.</p>
+        <p style="margin-top:15px; font-size:14px;"> Delivery available. Select at checkout.</p>
       </div>
     </div>
 
@@ -623,7 +622,7 @@ body {
         <h3>Order Summary</h3>
         <div style="margin: 15px 0; padding: 15px 0; border-bottom: 1px solid rgba(204,201,220,0.1);">
           <div style="display: flex; justify-content: space-between;">
-            <span>📦 A Changed Woman</span>
+            <span> A Changed Woman</span>
             <span style="color: #FFBF00;">FREE</span>
           </div>
           <div style="font-size:13px; opacity:0.6;">Quantity: 1</div>
@@ -642,7 +641,7 @@ body {
 <div id="page-receipt" class="page">
   <div class="wrap" style="text-align: center; padding: 30px 0;">
     <div style="width: 60px; height: 60px; background: #FFBF00; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700; color: #040926; margin-bottom: 15px;">✓</div>
-    <h1 style="color: #040926; font-size: 32px;">Order Confirmed! 🎉</h1>
+    <h1 style="color: #040926; font-size: 32px;">Order Confirmed! </h1>
     <p style="color: #1D201F;">She's on her way. No tracking number — just show up.</p>
   </div>
 
@@ -671,13 +670,13 @@ body {
   </div>
 
   <div class="receipt-actions">
-    <a id="whatsappLink" href="#" class="btn-whatsapp" target="_blank">💬 Continue to WhatsApp</a>
-    <a class="btn btn-outline btn-block" onclick="showPage('home')" style="cursor:pointer;">🏠 Back to Home</a>
+    <a id="whatsappLink" href="#" class="btn-whatsapp" target="_blank"> Continue to WhatsApp</a>
+    <a class="btn btn-outline btn-block" onclick="showPage('home')" style="cursor:pointer;"> Back to Home</a>
   </div>
 </div>
 
 <!-- FOOTER -->
-<div class="footer">✨ Upgraded. AFTER A LOT OF WORK</div>
+<div class="footer"> RESTOCKED. AFTER A LOT OF WORK</div>
 
 <!-- TOAST -->
 <div id="toast" class="toast"></div>
@@ -713,7 +712,7 @@ function addToCart() {
   let cart = getCart();
   cart.items = 1;
   setCart(cart);
-  showToast('Added to cart! 🎉');
+  showToast('Added to cart!');
 }
 
 // ===== TOAST =====
